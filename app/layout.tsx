@@ -57,6 +57,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <link rel="dns-prefetch" href="https://cdn.converteai.net" />
         <link rel="dns-prefetch" href="https://scripts.converteai.net" />
         <link rel="dns-prefetch" href="https://images.converteai.net" />
+        <link rel="dns-prefetch" href="https://m3u8.vturb.net" />
         <link rel="dns-prefetch" href="https://license.vturb.com" />
         {/* Script oficial de rastreamento de UTMs da Utmify (baixado do
             painel em app.utmify.com.br > Integrações). Inserido via
