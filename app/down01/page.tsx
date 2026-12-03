@@ -14,10 +14,10 @@ const PERGUNTAS_FREQUENTES = [
   {
     pergunta: "Por quanto tempo terei acesso?",
     resposta:
-      "Você terá acesso ao acompanhamento por 1 ano completo — tempo mais que suficiente para assistir todas as aulas, praticar e atingir a fluência no coreano no seu próprio ritmo.",
+      "Você terá acesso à formação por 1 ano completo — tempo mais que suficiente para assistir todas as aulas, praticar e atingir a fluência no coreano no seu próprio ritmo.",
   },
   {
-    pergunta: "O que está incluso no acompanhamento?",
+    pergunta: "O que está incluso na formação?",
     resposta:
       "Acesso completo a todo o conteúdo: aulas gravadas (que você pode assistir quantas vezes quiser, no seu tempo) e também às aulas ao vivo, onde você pode tirar dúvidas e praticar em tempo real.",
   },
@@ -147,8 +147,8 @@ export default function Downsell01() {
 
           {/* b) HEADLINE PRINCIPAL */}
           <h1 className="mt-4 text-center text-3xl font-extrabold uppercase leading-tight text-black md:text-4xl">
-            Essa é a sua última chance de entrar no acompanhamento com{" "}
-            <span className="text-[#DC2626]">mais de 50% de desconto!</span>
+            Essa é a sua última chance de entrar na formação com{" "}
+            <span className="text-[#DC2626]">mais de 60% de desconto!</span>
           </h1>
 
           {/* c) CRONÔMETRO REGRESSIVO */}
@@ -164,8 +164,8 @@ export default function Downsell01() {
               (se não, você não estaria aqui).
             </p>
             <p>
-              Por isso, somente aqui agora, vou te entregar o mesmo
-              acompanhamento,{" "}
+              Por isso, somente aqui agora, vou te entregar a mesma
+              formação,{" "}
               <strong className="font-bold text-black">
                 porém com 1 ano de duração
               </strong>{" "}
@@ -204,10 +204,10 @@ export default function Downsell01() {
                 Por apenas
               </span>
               <span className="block break-words text-3xl font-black text-[#DC2626] sm:text-4xl md:text-5xl">
-                12x de R$ 49,90
+                12x de R$ 39,90
               </span>
               <span className="block text-base font-medium text-gray-600 sm:text-lg">
-                ou R$ 497 à vista!
+                ou R$ 397 à vista!
               </span>
             </div>
 
