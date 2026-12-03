@@ -18,7 +18,7 @@ const PROGRESSO_PERCENTUAL = 78;
 
 // Id do player VTurb desta oferta — usado tanto para montar o embed quanto
 // para o DownsellCtaButton localizar o botão de CTA nativo correspondente.
-const VIDEO_PLAYER_ID = "vid-6ab7bcae5f99ef73c248f9ef";
+const VIDEO_PLAYER_ID = "vid-6b119418aa9c3daf4be5bf97";
 
 export default function Upsell01() {
   return (
@@ -39,7 +39,7 @@ export default function Upsell01() {
       />
       <link
         rel="preload"
-        href="https://scripts.converteai.net/dda5cf5d-f047-4bf8-b030-7f12b60b4043/players/6ab7bcae5f99ef73c248f9ef/v4/player.js"
+        href="https://scripts.converteai.net/dda5cf5d-f047-4bf8-b030-7f12b60b4043/players/6b119418aa9c3daf4be5bf97/v4/player.js"
         as="script"
       />
       <link
@@ -49,7 +49,7 @@ export default function Upsell01() {
       />
       <link
         rel="preload"
-        href="https://cdn.converteai.net/dda5cf5d-f047-4bf8-b030-7f12b60b4043/6ab7bc743874d0dcedf917cb/main.m3u8"
+        href="https://cdn.converteai.net/dda5cf5d-f047-4bf8-b030-7f12b60b4043/6b11924283768571b13e5a91/main.m3u8"
         as="fetch"
         crossOrigin="anonymous"
       />
@@ -100,7 +100,7 @@ export default function Upsell01() {
             <div className="relative mx-auto mt-8 w-full max-w-[420px] overflow-hidden rounded-lg sm:mt-10">
               <VturbPlayer
                 id={VIDEO_PLAYER_ID}
-                scriptSrc="https://scripts.converteai.net/dda5cf5d-f047-4bf8-b030-7f12b60b4043/players/6ab7bcae5f99ef73c248f9ef/v4/player.js"
+                scriptSrc="https://scripts.converteai.net/dda5cf5d-f047-4bf8-b030-7f12b60b4043/players/6b119418aa9c3daf4be5bf97/v4/player.js"
               />
             </div>
 
