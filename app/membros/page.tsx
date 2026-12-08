@@ -10,17 +10,33 @@ export default function Membros() {
   return (
     <div className="flex min-h-screen flex-col bg-white">
       <main className="flex flex-1 items-center justify-center px-4 py-10">
-        {/* Placeholder do vídeo (16:9). Trocar pelo player quando definido. */}
-        <div className="flex aspect-video w-full max-w-[880px] items-center justify-center rounded-lg bg-neutral-900">
-          <svg
-            aria-hidden="true"
-            viewBox="0 0 64 64"
-            className="h-16 w-16 text-white/80 sm:h-20 sm:w-20"
-            fill="none"
+        {/* Limita a largura. No computador ela acompanha a altura da tela
+            (208px = espaçamento do main + rodapé + folga), para caber numa
+            dobra; no celular o vídeo usa a largura disponível. */}
+        <div className="mx-auto w-full max-w-[420px] sm:max-w-[clamp(240px,calc((100svh_-_208px)*9/16),420px)]">
+          {/* Proporção 9:16. Precisa ficar numa caixa separada: o
+              padding-top em % é calculado sobre a largura da caixa de fora. */}
+          <div
+            className="overflow-hidden rounded-lg"
+            style={{
+              position: "relative",
+              width: "100%",
+              paddingTop: "177.77777777777777%",
+            }}
           >
-            <circle cx="32" cy="32" r="29" stroke="currentColor" strokeWidth="3" />
-            <path d="M26 20.5v23l19-11.5-19-11.5Z" fill="currentColor" />
-          </svg>
+            <iframe
+              id="panda-37ab5bf3-6a9c-4c8b-84d4-73b7abefc6a3"
+              src="https://player-vz-52703098-ed8.tv.pandavideo.com.br/embed/?v=37ab5bf3-6a9c-4c8b-84d4-73b7abefc6a3"
+              style={{ border: "none", position: "absolute", top: 0, left: 0 }}
+              allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture"
+              allowFullScreen
+              width="100%"
+              height="100%"
+              title="Vídeo"
+              // O tipo do <iframe> no React não declara fetchPriority.
+              {...({ fetchPriority: "high" } as Record<string, string>)}
+            />
+          </div>
         </div>
       </main>
 
